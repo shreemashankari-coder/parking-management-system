@@ -42,7 +42,7 @@ CREATE TABLE  parking_records (
 
 
 INSERT INTO admins (username, password)
-VALUES ('admin', 'admin123');
+VALUES ('enter admin user name', 'admin passwoed');
 
 
 INSERT INTO parking_slots (slot_number, vehicle_type, status) VALUES
